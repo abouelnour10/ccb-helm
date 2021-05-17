@@ -3,12 +3,12 @@ entries:
   xref-chart:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2021-05-17T06:46:10.784418977+02:00"
+    created: "2021-05-17T07:00:31.611896504+02:00"
     description: A Helm chart for Kubernetes
     digest: d6c487457d1a8397cbebc94537802486db53eea61d4660df526387b07f684786
     name: xref-chart
     type: application
     urls:
-    - xref-chart-0.1.0.tgz
+    - https://github.dxc.com/VF-DE-FixedNet/ccb-helm/xref-chart-0.1.0.tgz
     version: 0.1.0
-generated: "2021-05-17T06:46:10.782889299+02:00"
+generated: "2021-05-17T07:00:31.611436132+02:00"
